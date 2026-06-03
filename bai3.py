@@ -27,7 +27,6 @@ def find_student_by_id(student_id, list_student):
     return False
 
 def validate_score(score_input):
-    # Cho phép số thập phân, chỉ một dấu chấm
     if score_input.replace(".", "", 1).isdigit() == True:
         score = float(score_input)
         if score >= 0 and score <= 10:
